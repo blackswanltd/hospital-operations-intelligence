@@ -1,0 +1,1001 @@
+case_id,date,department,trays,minutes_before_case
+1,2026-01-04,General Surgery,12,25
+2,2026-01-29,Orthopedics,3,-19
+3,2026-03-17,General Surgery,7,-37
+4,2026-01-12,General Surgery,4,14
+5,2026-03-13,General Surgery,4,62
+6,2026-02-27,Orthopedics,10,26
+7,2026-01-21,General Surgery,12,63
+8,2026-02-05,Cardiac,3,10
+9,2026-01-14,Cardiac,2,52
+10,2026-02-15,General Surgery,6,22
+11,2026-02-28,General Surgery,9,-14
+12,2026-01-11,Neurosurgery,9,30
+13,2026-03-15,Cardiac,4,-28
+14,2026-03-26,General Surgery,4,29
+15,2026-01-30,General Surgery,2,52
+16,2026-02-28,Cardiac,11,48
+17,2026-02-17,Orthopedics,6,8
+18,2026-03-31,Cardiac,11,-27
+19,2026-03-10,Orthopedics,12,17
+20,2026-03-01,Orthopedics,7,24
+21,2026-03-29,Orthopedics,6,-31
+22,2026-01-05,Orthopedics,6,57
+23,2026-01-09,Cardiac,4,35
+24,2026-03-25,Orthopedics,8,56
+25,2026-01-19,Neurosurgery,5,-10
+26,2026-03-13,Orthopedics,9,22
+27,2026-03-16,Neurosurgery,7,47
+28,2026-01-18,Orthopedics,9,81
+29,2026-01-07,General Surgery,2,-6
+30,2026-03-29,Orthopedics,7,-29
+31,2026-02-18,Neurosurgery,10,74
+32,2026-03-12,Cardiac,1,-16
+33,2026-03-24,Cardiac,6,-17
+34,2026-02-25,Cardiac,3,71
+35,2026-02-03,General Surgery,9,0
+36,2026-03-22,General Surgery,5,84
+37,2026-01-20,Orthopedics,6,-4
+38,2026-03-18,General Surgery,6,80
+39,2026-01-15,General Surgery,6,33
+40,2026-01-08,Orthopedics,4,-25
+41,2026-03-04,General Surgery,2,-13
+42,2026-03-26,Orthopedics,8,-3
+43,2026-03-09,Cardiac,10,63
+44,2026-03-11,Orthopedics,12,6
+45,2026-02-21,Cardiac,11,50
+46,2026-03-08,Neurosurgery,8,-15
+47,2026-01-29,Orthopedics,2,41
+48,2026-03-17,General Surgery,9,13
+49,2026-01-01,Orthopedics,2,-30
+50,2026-01-09,Orthopedics,1,39
+51,2026-03-07,General Surgery,4,26
+52,2026-01-28,Neurosurgery,9,-12
+53,2026-02-01,Neurosurgery,8,59
+54,2026-01-13,Orthopedics,2,65
+55,2026-02-24,Cardiac,7,74
+56,2026-03-28,General Surgery,11,-20
+57,2026-02-21,General Surgery,12,41
+58,2026-02-01,General Surgery,4,3
+59,2026-01-18,Neurosurgery,7,1
+60,2026-03-01,Cardiac,4,-26
+61,2026-03-12,Neurosurgery,2,-33
+62,2026-01-12,General Surgery,4,-3
+63,2026-03-04,Neurosurgery,8,9
+64,2026-01-08,Neurosurgery,3,52
+65,2026-02-19,General Surgery,5,71
+66,2026-02-24,Cardiac,12,79
+67,2026-01-25,Orthopedics,5,10
+68,2026-03-16,General Surgery,12,-30
+69,2026-01-08,Cardiac,1,77
+70,2026-01-08,Orthopedics,9,-25
+71,2026-01-09,Orthopedics,10,-28
+72,2026-02-21,Orthopedics,2,18
+73,2026-03-21,General Surgery,2,62
+74,2026-02-03,Cardiac,4,35
+75,2026-02-03,Orthopedics,7,-12
+76,2026-02-28,Cardiac,6,-27
+77,2026-02-28,General Surgery,10,-20
+78,2026-03-10,General Surgery,4,84
+79,2026-01-17,Cardiac,6,-28
+80,2026-02-17,Orthopedics,5,-5
+81,2026-03-11,Neurosurgery,12,32
+82,2026-03-27,General Surgery,9,31
+83,2026-01-18,General Surgery,5,-16
+84,2026-03-12,General Surgery,3,24
+85,2026-03-19,Cardiac,4,42
+86,2026-03-29,Orthopedics,11,22
+87,2026-02-02,Neurosurgery,1,-22
+88,2026-02-05,Neurosurgery,1,-45
+89,2026-01-17,Cardiac,11,22
+90,2026-02-26,Orthopedics,9,64
+91,2026-01-15,General Surgery,2,-7
+92,2026-02-17,General Surgery,10,-8
+93,2026-01-17,Neurosurgery,1,33
+94,2026-01-06,Cardiac,6,8
+95,2026-03-27,Orthopedics,2,45
+96,2026-03-21,Neurosurgery,12,-6
+97,2026-01-21,Orthopedics,3,60
+98,2026-01-23,General Surgery,12,40
+99,2026-03-27,Neurosurgery,12,18
+100,2026-01-21,Cardiac,12,-18
+101,2026-01-05,Neurosurgery,8,11
+102,2026-02-28,Orthopedics,6,33
+103,2026-01-29,Orthopedics,1,4
+104,2026-02-12,Neurosurgery,5,-28
+105,2026-02-14,Cardiac,11,85
+106,2026-03-28,Neurosurgery,9,39
+107,2026-01-15,General Surgery,5,0
+108,2026-01-05,Cardiac,2,66
+109,2026-02-10,Cardiac,7,85
+110,2026-02-19,General Surgery,10,3
+111,2026-01-06,Cardiac,12,66
+112,2026-03-08,General Surgery,9,5
+113,2026-02-25,Cardiac,2,39
+114,2026-03-26,Cardiac,2,31
+115,2026-03-27,Cardiac,7,38
+116,2026-03-31,Neurosurgery,5,-13
+117,2026-02-23,Orthopedics,11,52
+118,2026-03-20,Orthopedics,10,32
+119,2026-03-12,Neurosurgery,1,32
+120,2026-01-27,Cardiac,7,37
+121,2026-02-26,Neurosurgery,8,9
+122,2026-01-22,Neurosurgery,11,-24
+123,2026-03-07,Cardiac,11,40
+124,2026-01-31,General Surgery,11,34
+125,2026-01-26,Orthopedics,3,-39
+126,2026-02-01,General Surgery,8,-27
+127,2026-02-23,Neurosurgery,11,4
+128,2026-03-05,Neurosurgery,7,17
+129,2026-03-25,Orthopedics,12,-44
+130,2026-02-24,General Surgery,4,0
+131,2026-01-07,Neurosurgery,9,18
+132,2026-02-28,General Surgery,3,73
+133,2026-02-26,Cardiac,10,84
+134,2026-03-12,Neurosurgery,8,-5
+135,2026-02-27,Neurosurgery,5,18
+136,2026-03-08,Cardiac,8,16
+137,2026-02-26,Cardiac,2,28
+138,2026-02-04,Orthopedics,6,36
+139,2026-01-18,General Surgery,3,14
+140,2026-03-30,Neurosurgery,3,9
+141,2026-02-23,General Surgery,7,39
+142,2026-02-23,Neurosurgery,1,7
+143,2026-02-19,Neurosurgery,10,-40
+144,2026-03-03,Neurosurgery,1,45
+145,2026-02-19,Cardiac,7,11
+146,2026-01-29,Neurosurgery,5,66
+147,2026-01-04,Neurosurgery,7,41
+148,2026-01-22,Neurosurgery,8,-13
+149,2026-02-20,General Surgery,10,-39
+150,2026-03-24,General Surgery,7,-11
+151,2026-01-24,Neurosurgery,1,21
+152,2026-02-11,Neurosurgery,4,71
+153,2026-02-13,Cardiac,7,26
+154,2026-02-02,Neurosurgery,2,75
+155,2026-03-11,General Surgery,1,44
+156,2026-03-25,Orthopedics,2,-35
+157,2026-02-01,General Surgery,4,-40
+158,2026-01-31,Orthopedics,3,76
+159,2026-03-14,General Surgery,4,74
+160,2026-02-17,Cardiac,3,-16
+161,2026-02-09,Orthopedics,2,-39
+162,2026-03-15,Cardiac,11,51
+163,2026-01-26,Neurosurgery,2,17
+164,2026-03-31,General Surgery,5,-15
+165,2026-02-14,General Surgery,9,64
+166,2026-01-09,Cardiac,9,42
+167,2026-02-23,General Surgery,8,-18
+168,2026-02-16,Neurosurgery,11,72
+169,2026-02-25,Orthopedics,3,88
+170,2026-03-20,Cardiac,9,78
+171,2026-02-25,Neurosurgery,12,23
+172,2026-02-01,Cardiac,2,26
+173,2026-02-01,Neurosurgery,8,52
+174,2026-01-04,Cardiac,8,38
+175,2026-03-04,Orthopedics,4,45
+176,2026-02-13,Cardiac,5,25
+177,2026-03-08,General Surgery,4,-24
+178,2026-02-22,Orthopedics,8,16
+179,2026-03-24,Neurosurgery,12,80
+180,2026-01-03,Neurosurgery,2,30
+181,2026-02-21,Orthopedics,12,17
+182,2026-03-26,Cardiac,10,49
+183,2026-03-12,Neurosurgery,9,43
+184,2026-03-12,Neurosurgery,6,45
+185,2026-02-04,Neurosurgery,5,19
+186,2026-01-16,Orthopedics,12,4
+187,2026-01-16,Cardiac,12,2
+188,2026-01-28,Orthopedics,12,78
+189,2026-03-17,Cardiac,9,27
+190,2026-01-25,General Surgery,5,13
+191,2026-01-23,Cardiac,5,-42
+192,2026-02-05,Orthopedics,1,-32
+193,2026-03-31,Cardiac,3,80
+194,2026-01-02,General Surgery,10,27
+195,2026-03-03,Neurosurgery,8,42
+196,2026-01-07,Orthopedics,5,77
+197,2026-01-09,General Surgery,7,80
+198,2026-03-15,General Surgery,11,-32
+199,2026-01-20,Orthopedics,10,32
+200,2026-02-01,General Surgery,2,61
+201,2026-03-08,Orthopedics,7,70
+202,2026-02-08,Neurosurgery,10,64
+203,2026-03-14,Cardiac,10,-30
+204,2026-01-27,General Surgery,11,9
+205,2026-03-26,Cardiac,2,-5
+206,2026-01-23,Orthopedics,9,-26
+207,2026-01-01,Orthopedics,7,70
+208,2026-02-07,Neurosurgery,1,14
+209,2026-02-06,Cardiac,12,71
+210,2026-03-29,General Surgery,4,22
+211,2026-02-24,Orthopedics,2,12
+212,2026-02-04,Orthopedics,3,-27
+213,2026-01-22,General Surgery,5,28
+214,2026-01-16,Neurosurgery,8,32
+215,2026-02-04,Neurosurgery,9,81
+216,2026-01-11,Neurosurgery,10,-35
+217,2026-02-11,Neurosurgery,10,19
+218,2026-01-12,General Surgery,4,-40
+219,2026-03-15,Cardiac,1,-1
+220,2026-03-08,Neurosurgery,11,68
+221,2026-01-24,Cardiac,10,66
+222,2026-01-12,Neurosurgery,8,44
+223,2026-02-12,Neurosurgery,6,-19
+224,2026-02-12,Orthopedics,7,81
+225,2026-03-26,Cardiac,7,-36
+226,2026-01-12,Neurosurgery,6,19
+227,2026-01-15,Cardiac,7,86
+228,2026-03-26,General Surgery,9,73
+229,2026-01-07,Neurosurgery,4,87
+230,2026-03-21,Cardiac,8,68
+231,2026-01-27,General Surgery,5,-12
+232,2026-02-26,Cardiac,12,79
+233,2026-01-04,General Surgery,11,16
+234,2026-02-09,Orthopedics,9,-42
+235,2026-01-12,Neurosurgery,4,-16
+236,2026-01-16,Neurosurgery,11,-6
+237,2026-02-07,Neurosurgery,9,24
+238,2026-03-03,Neurosurgery,8,17
+239,2026-03-12,Neurosurgery,3,53
+240,2026-03-18,Orthopedics,9,-11
+241,2026-02-05,General Surgery,7,42
+242,2026-01-01,Cardiac,5,31
+243,2026-01-20,Neurosurgery,8,78
+244,2026-02-12,Cardiac,9,51
+245,2026-02-11,Neurosurgery,4,16
+246,2026-01-30,Neurosurgery,7,-34
+247,2026-03-02,Cardiac,12,52
+248,2026-03-26,Neurosurgery,11,-7
+249,2026-01-05,Neurosurgery,3,83
+250,2026-01-13,Cardiac,8,-20
+251,2026-01-02,Neurosurgery,12,-9
+252,2026-03-25,Neurosurgery,3,-26
+253,2026-02-03,Neurosurgery,6,56
+254,2026-02-12,General Surgery,11,52
+255,2026-03-22,Cardiac,12,79
+256,2026-03-21,General Surgery,2,15
+257,2026-01-30,Cardiac,12,-22
+258,2026-01-13,Neurosurgery,11,-20
+259,2026-01-22,Neurosurgery,12,31
+260,2026-01-06,General Surgery,6,-31
+261,2026-02-15,Cardiac,6,65
+262,2026-02-01,Orthopedics,9,60
+263,2026-01-22,Orthopedics,3,-25
+264,2026-03-21,Neurosurgery,11,16
+265,2026-03-16,Neurosurgery,3,14
+266,2026-03-23,Neurosurgery,5,72
+267,2026-03-27,Cardiac,1,74
+268,2026-03-28,Cardiac,9,-5
+269,2026-02-26,General Surgery,6,31
+270,2026-03-30,Neurosurgery,5,71
+271,2026-01-26,Cardiac,7,78
+272,2026-01-31,General Surgery,7,46
+273,2026-03-31,Cardiac,5,-40
+274,2026-02-05,Neurosurgery,1,-33
+275,2026-02-06,Neurosurgery,4,45
+276,2026-03-23,Orthopedics,4,19
+277,2026-03-22,Orthopedics,2,-35
+278,2026-02-26,Cardiac,1,48
+279,2026-01-12,Orthopedics,5,38
+280,2026-01-23,Neurosurgery,4,-12
+281,2026-03-09,Cardiac,9,24
+282,2026-02-02,Orthopedics,8,30
+283,2026-01-15,Cardiac,8,-26
+284,2026-01-29,Orthopedics,11,56
+285,2026-01-12,Cardiac,7,-42
+286,2026-03-10,Cardiac,2,71
+287,2026-03-28,Cardiac,12,22
+288,2026-03-23,Neurosurgery,6,-18
+289,2026-03-02,Orthopedics,1,38
+290,2026-03-24,Orthopedics,2,73
+291,2026-03-25,Cardiac,7,-16
+292,2026-01-06,Orthopedics,1,32
+293,2026-01-15,Neurosurgery,2,15
+294,2026-02-19,Orthopedics,8,49
+295,2026-03-17,Neurosurgery,12,-6
+296,2026-03-25,Neurosurgery,2,80
+297,2026-02-05,Neurosurgery,1,49
+298,2026-02-26,Orthopedics,8,15
+299,2026-01-13,Cardiac,11,49
+300,2026-01-08,Cardiac,7,25
+301,2026-01-16,Orthopedics,8,-22
+302,2026-03-24,Orthopedics,11,-40
+303,2026-02-12,General Surgery,4,-13
+304,2026-01-09,Orthopedics,9,8
+305,2026-01-30,Orthopedics,6,-8
+306,2026-02-05,General Surgery,3,-12
+307,2026-01-23,Cardiac,2,-39
+308,2026-01-02,Orthopedics,6,15
+309,2026-01-03,Cardiac,3,22
+310,2026-01-17,General Surgery,12,62
+311,2026-01-09,General Surgery,8,69
+312,2026-03-07,Cardiac,10,-18
+313,2026-03-06,Neurosurgery,4,-34
+314,2026-02-28,Cardiac,11,-38
+315,2026-03-03,General Surgery,7,64
+316,2026-03-04,General Surgery,12,68
+317,2026-01-11,General Surgery,6,-8
+318,2026-01-17,General Surgery,5,38
+319,2026-03-18,Neurosurgery,9,30
+320,2026-03-06,Neurosurgery,10,65
+321,2026-03-31,General Surgery,2,10
+322,2026-02-27,Neurosurgery,4,60
+323,2026-02-28,Cardiac,7,61
+324,2026-02-10,General Surgery,7,35
+325,2026-02-17,Cardiac,3,76
+326,2026-01-12,General Surgery,2,-22
+327,2026-01-13,Neurosurgery,12,50
+328,2026-03-13,Orthopedics,1,39
+329,2026-02-22,General Surgery,6,63
+330,2026-02-06,General Surgery,10,34
+331,2026-01-14,Cardiac,10,84
+332,2026-01-20,Orthopedics,11,78
+333,2026-01-14,Orthopedics,6,49
+334,2026-02-05,General Surgery,10,12
+335,2026-03-13,Neurosurgery,10,-39
+336,2026-01-04,Cardiac,3,24
+337,2026-02-13,Cardiac,6,-44
+338,2026-01-19,Orthopedics,10,57
+339,2026-01-19,General Surgery,12,-38
+340,2026-03-09,General Surgery,4,51
+341,2026-02-28,Neurosurgery,6,-5
+342,2026-02-09,Cardiac,12,38
+343,2026-01-07,General Surgery,3,-5
+344,2026-03-28,General Surgery,2,24
+345,2026-03-26,Neurosurgery,7,79
+346,2026-02-23,Neurosurgery,5,10
+347,2026-02-14,General Surgery,7,-17
+348,2026-03-28,Cardiac,11,79
+349,2026-01-06,Cardiac,4,56
+350,2026-01-01,General Surgery,4,32
+351,2026-01-18,Orthopedics,5,29
+352,2026-01-16,Cardiac,1,82
+353,2026-01-23,Neurosurgery,3,52
+354,2026-03-06,Orthopedics,9,45
+355,2026-02-20,General Surgery,12,-35
+356,2026-01-03,Neurosurgery,8,-26
+357,2026-03-15,Cardiac,7,58
+358,2026-02-07,Neurosurgery,2,58
+359,2026-02-11,General Surgery,3,72
+360,2026-01-12,Cardiac,7,-18
+361,2026-02-25,Orthopedics,10,57
+362,2026-02-20,General Surgery,5,41
+363,2026-02-12,Orthopedics,3,-26
+364,2026-03-09,General Surgery,9,4
+365,2026-02-14,Cardiac,12,-8
+366,2026-01-14,Orthopedics,3,20
+367,2026-01-23,Orthopedics,10,-6
+368,2026-01-23,General Surgery,11,81
+369,2026-03-14,Neurosurgery,10,69
+370,2026-03-22,Cardiac,6,-7
+371,2026-01-09,Neurosurgery,8,68
+372,2026-02-05,Cardiac,10,-31
+373,2026-03-06,Cardiac,2,34
+374,2026-02-27,Neurosurgery,1,-31
+375,2026-02-06,Cardiac,2,-22
+376,2026-03-01,Neurosurgery,10,-35
+377,2026-03-15,Neurosurgery,11,3
+378,2026-03-19,Cardiac,8,83
+379,2026-01-08,Orthopedics,8,-19
+380,2026-01-11,Cardiac,9,-1
+381,2026-02-01,General Surgery,12,67
+382,2026-03-09,Neurosurgery,9,-5
+383,2026-02-17,Cardiac,5,54
+384,2026-02-13,Neurosurgery,11,-32
+385,2026-01-09,Cardiac,6,-21
+386,2026-02-06,Neurosurgery,5,-7
+387,2026-01-11,Cardiac,10,-9
+388,2026-02-09,Cardiac,11,55
+389,2026-03-18,Orthopedics,12,-24
+390,2026-03-13,Cardiac,7,39
+391,2026-03-27,Orthopedics,12,89
+392,2026-03-24,General Surgery,11,63
+393,2026-01-03,Cardiac,6,34
+394,2026-01-28,Orthopedics,6,79
+395,2026-01-29,Orthopedics,3,-6
+396,2026-02-07,General Surgery,2,84
+397,2026-03-26,General Surgery,6,-12
+398,2026-01-20,Neurosurgery,3,1
+399,2026-02-26,Orthopedics,1,60
+400,2026-03-28,Cardiac,12,15
+401,2026-03-20,Neurosurgery,5,69
+402,2026-03-10,Orthopedics,4,34
+403,2026-01-25,Neurosurgery,6,67
+404,2026-02-06,Neurosurgery,7,83
+405,2026-01-21,Neurosurgery,4,-10
+406,2026-01-07,Cardiac,11,78
+407,2026-03-12,Cardiac,2,87
+408,2026-02-06,General Surgery,2,-4
+409,2026-02-27,Cardiac,9,-8
+410,2026-01-12,Neurosurgery,4,70
+411,2026-01-04,Cardiac,7,-32
+412,2026-03-06,Neurosurgery,6,15
+413,2026-01-11,Neurosurgery,6,12
+414,2026-02-10,General Surgery,2,40
+415,2026-01-18,Orthopedics,1,28
+416,2026-03-31,Neurosurgery,3,75
+417,2026-03-20,Neurosurgery,1,-25
+418,2026-02-02,General Surgery,4,-7
+419,2026-01-15,Neurosurgery,5,15
+420,2026-01-16,Cardiac,1,16
+421,2026-03-23,Neurosurgery,10,72
+422,2026-01-15,General Surgery,8,-41
+423,2026-01-19,Orthopedics,5,64
+424,2026-03-20,General Surgery,6,16
+425,2026-01-24,Neurosurgery,11,-24
+426,2026-01-09,Cardiac,9,84
+427,2026-02-19,General Surgery,8,-34
+428,2026-02-17,Neurosurgery,5,-41
+429,2026-01-09,Cardiac,6,16
+430,2026-03-16,General Surgery,12,40
+431,2026-01-06,Orthopedics,6,41
+432,2026-03-29,Orthopedics,8,77
+433,2026-01-18,Orthopedics,2,72
+434,2026-02-07,General Surgery,4,-34
+435,2026-01-06,Orthopedics,6,34
+436,2026-03-11,Neurosurgery,8,19
+437,2026-03-24,General Surgery,4,28
+438,2026-01-07,Cardiac,11,39
+439,2026-01-16,Cardiac,6,66
+440,2026-02-26,Neurosurgery,7,41
+441,2026-03-05,Orthopedics,12,82
+442,2026-03-08,Cardiac,5,-24
+443,2026-01-11,Neurosurgery,7,1
+444,2026-02-11,Cardiac,2,-25
+445,2026-03-26,Cardiac,5,33
+446,2026-03-19,Neurosurgery,12,64
+447,2026-03-30,Orthopedics,8,44
+448,2026-01-06,Neurosurgery,12,45
+449,2026-02-05,Neurosurgery,11,-31
+450,2026-03-27,General Surgery,11,58
+451,2026-03-07,Cardiac,12,-5
+452,2026-01-19,General Surgery,10,67
+453,2026-01-17,General Surgery,2,15
+454,2026-02-16,Cardiac,7,-37
+455,2026-03-28,Orthopedics,8,49
+456,2026-02-26,Cardiac,2,-10
+457,2026-02-20,Cardiac,6,26
+458,2026-01-15,Orthopedics,1,2
+459,2026-03-08,Neurosurgery,7,-15
+460,2026-02-03,Cardiac,12,69
+461,2026-03-20,Orthopedics,5,80
+462,2026-01-16,Orthopedics,3,-27
+463,2026-01-23,Neurosurgery,12,68
+464,2026-03-29,General Surgery,6,43
+465,2026-03-12,General Surgery,9,29
+466,2026-01-21,Cardiac,12,-1
+467,2026-03-07,Cardiac,4,-14
+468,2026-01-18,Orthopedics,4,81
+469,2026-02-16,General Surgery,9,49
+470,2026-03-12,Neurosurgery,3,-23
+471,2026-02-09,General Surgery,7,77
+472,2026-02-22,Neurosurgery,10,-27
+473,2026-02-10,Orthopedics,11,-27
+474,2026-03-01,Neurosurgery,11,87
+475,2026-01-17,Cardiac,9,1
+476,2026-02-25,Orthopedics,9,-31
+477,2026-03-08,General Surgery,3,32
+478,2026-01-21,Orthopedics,6,12
+479,2026-03-08,Cardiac,5,-25
+480,2026-01-26,Cardiac,11,25
+481,2026-03-22,Orthopedics,5,-22
+482,2026-03-17,Orthopedics,10,-6
+483,2026-03-26,Orthopedics,10,41
+484,2026-01-04,General Surgery,2,-34
+485,2026-03-25,Cardiac,4,61
+486,2026-03-05,General Surgery,11,29
+487,2026-03-03,Cardiac,4,58
+488,2026-02-28,Cardiac,2,-30
+489,2026-02-26,Orthopedics,7,78
+490,2026-01-27,Neurosurgery,6,-9
+491,2026-02-10,Cardiac,12,43
+492,2026-01-17,Neurosurgery,6,86
+493,2026-02-10,General Surgery,4,74
+494,2026-02-04,General Surgery,8,18
+495,2026-01-13,Orthopedics,1,29
+496,2026-03-20,Neurosurgery,7,18
+497,2026-02-11,Orthopedics,10,35
+498,2026-01-21,Orthopedics,8,86
+499,2026-03-05,Neurosurgery,5,82
+500,2026-01-12,General Surgery,7,84
+501,2026-01-31,Neurosurgery,4,45
+502,2026-01-07,General Surgery,5,81
+503,2026-02-06,Neurosurgery,9,-43
+504,2026-02-25,General Surgery,3,22
+505,2026-02-21,Cardiac,6,-34
+506,2026-01-07,Neurosurgery,10,4
+507,2026-03-12,Cardiac,5,-27
+508,2026-03-06,Neurosurgery,8,26
+509,2026-01-17,General Surgery,2,55
+510,2026-02-13,Cardiac,9,48
+511,2026-01-26,Orthopedics,10,85
+512,2026-03-06,Neurosurgery,1,-34
+513,2026-01-18,General Surgery,12,40
+514,2026-03-08,Neurosurgery,8,-7
+515,2026-02-11,Orthopedics,10,36
+516,2026-02-20,Orthopedics,10,31
+517,2026-03-06,Cardiac,9,80
+518,2026-03-02,Cardiac,1,49
+519,2026-03-28,Cardiac,2,61
+520,2026-03-30,Cardiac,11,-39
+521,2026-02-03,Neurosurgery,11,13
+522,2026-03-16,General Surgery,8,-2
+523,2026-01-19,Neurosurgery,11,17
+524,2026-03-15,General Surgery,12,-17
+525,2026-01-03,Orthopedics,8,35
+526,2026-01-20,Neurosurgery,7,7
+527,2026-03-06,Neurosurgery,10,75
+528,2026-01-18,General Surgery,9,8
+529,2026-03-26,Cardiac,8,89
+530,2026-02-10,Neurosurgery,3,72
+531,2026-03-11,Cardiac,6,22
+532,2026-01-25,Neurosurgery,4,26
+533,2026-01-29,Cardiac,5,28
+534,2026-03-30,Orthopedics,12,80
+535,2026-03-03,Cardiac,6,25
+536,2026-01-16,Cardiac,10,52
+537,2026-02-14,Neurosurgery,3,29
+538,2026-02-06,General Surgery,12,-25
+539,2026-02-26,Cardiac,11,20
+540,2026-01-28,Neurosurgery,4,24
+541,2026-01-18,Cardiac,2,16
+542,2026-01-07,Orthopedics,11,90
+543,2026-03-23,Orthopedics,4,-32
+544,2026-02-22,General Surgery,6,75
+545,2026-03-29,General Surgery,3,-44
+546,2026-02-22,Orthopedics,11,76
+547,2026-03-25,Neurosurgery,4,28
+548,2026-02-06,Cardiac,11,-30
+549,2026-03-25,General Surgery,10,14
+550,2026-01-23,General Surgery,7,0
+551,2026-02-20,General Surgery,8,2
+552,2026-01-05,Cardiac,1,31
+553,2026-02-12,General Surgery,5,71
+554,2026-01-18,Neurosurgery,9,74
+555,2026-01-25,Cardiac,2,39
+556,2026-02-28,Orthopedics,11,20
+557,2026-01-02,Orthopedics,12,41
+558,2026-03-14,Cardiac,11,4
+559,2026-03-20,Orthopedics,11,58
+560,2026-03-07,Neurosurgery,6,-23
+561,2026-03-27,Neurosurgery,2,2
+562,2026-03-03,Orthopedics,6,18
+563,2026-02-03,General Surgery,7,15
+564,2026-02-04,Neurosurgery,6,32
+565,2026-02-03,General Surgery,11,47
+566,2026-01-08,Orthopedics,11,-15
+567,2026-02-09,Neurosurgery,3,58
+568,2026-03-30,Cardiac,2,30
+569,2026-03-20,Cardiac,4,11
+570,2026-03-03,Orthopedics,3,71
+571,2026-02-23,Cardiac,12,75
+572,2026-02-01,Orthopedics,11,-25
+573,2026-03-09,Neurosurgery,12,47
+574,2026-03-14,General Surgery,2,-30
+575,2026-03-15,Orthopedics,9,-7
+576,2026-02-11,Orthopedics,9,68
+577,2026-03-29,General Surgery,4,80
+578,2026-03-07,General Surgery,8,-31
+579,2026-01-17,Neurosurgery,9,61
+580,2026-03-14,Neurosurgery,1,73
+581,2026-01-03,Cardiac,7,20
+582,2026-01-28,General Surgery,10,-27
+583,2026-02-24,General Surgery,6,-29
+584,2026-01-09,General Surgery,8,-37
+585,2026-02-22,Cardiac,3,-11
+586,2026-02-17,Neurosurgery,7,69
+587,2026-02-18,Neurosurgery,2,-11
+588,2026-01-16,Cardiac,3,55
+589,2026-01-29,Orthopedics,1,-40
+590,2026-03-01,Cardiac,11,63
+591,2026-01-30,Neurosurgery,4,72
+592,2026-01-20,Cardiac,5,3
+593,2026-01-05,General Surgery,11,62
+594,2026-01-31,General Surgery,4,-28
+595,2026-03-18,General Surgery,1,69
+596,2026-02-01,General Surgery,12,-34
+597,2026-02-26,Neurosurgery,4,10
+598,2026-01-18,General Surgery,9,29
+599,2026-03-15,Orthopedics,6,37
+600,2026-02-08,Orthopedics,3,88
+601,2026-02-22,Orthopedics,5,25
+602,2026-03-13,General Surgery,10,-1
+603,2026-03-13,Neurosurgery,8,-33
+604,2026-03-24,Cardiac,11,52
+605,2026-03-31,Cardiac,7,59
+606,2026-02-08,Orthopedics,7,2
+607,2026-01-31,Neurosurgery,4,31
+608,2026-03-01,Orthopedics,1,60
+609,2026-03-13,Neurosurgery,9,-11
+610,2026-02-01,Neurosurgery,5,7
+611,2026-03-24,Cardiac,2,70
+612,2026-01-12,Cardiac,9,3
+613,2026-02-04,General Surgery,7,-35
+614,2026-01-25,General Surgery,10,10
+615,2026-01-27,Neurosurgery,6,32
+616,2026-01-28,General Surgery,4,-15
+617,2026-02-01,Neurosurgery,12,7
+618,2026-01-31,Neurosurgery,9,37
+619,2026-02-18,Cardiac,8,46
+620,2026-02-03,Cardiac,6,86
+621,2026-03-01,Neurosurgery,2,75
+622,2026-01-27,Cardiac,6,35
+623,2026-01-06,Neurosurgery,10,11
+624,2026-01-03,Orthopedics,5,61
+625,2026-01-20,Cardiac,4,39
+626,2026-02-18,Orthopedics,10,17
+627,2026-03-12,Neurosurgery,11,41
+628,2026-03-04,Cardiac,12,80
+629,2026-01-22,Neurosurgery,12,45
+630,2026-01-18,Orthopedics,12,80
+631,2026-03-11,Orthopedics,11,-30
+632,2026-01-10,General Surgery,11,-33
+633,2026-02-22,General Surgery,3,14
+634,2026-01-20,General Surgery,1,10
+635,2026-02-17,Neurosurgery,1,78
+636,2026-01-03,Neurosurgery,1,60
+637,2026-01-03,General Surgery,9,25
+638,2026-01-03,Cardiac,9,65
+639,2026-01-14,Orthopedics,2,89
+640,2026-01-31,Orthopedics,4,89
+641,2026-02-15,Cardiac,5,56
+642,2026-02-17,General Surgery,7,72
+643,2026-03-31,Orthopedics,4,31
+644,2026-03-25,General Surgery,11,-37
+645,2026-02-21,General Surgery,7,51
+646,2026-01-08,Neurosurgery,11,-43
+647,2026-01-11,Orthopedics,8,66
+648,2026-03-14,Cardiac,2,90
+649,2026-01-30,General Surgery,4,76
+650,2026-01-06,Cardiac,2,26
+651,2026-01-23,General Surgery,6,-41
+652,2026-03-17,Orthopedics,3,56
+653,2026-02-08,General Surgery,3,16
+654,2026-03-28,Neurosurgery,9,39
+655,2026-01-18,Neurosurgery,12,-25
+656,2026-01-07,Cardiac,2,66
+657,2026-01-10,Orthopedics,6,56
+658,2026-01-04,Cardiac,11,24
+659,2026-03-04,Neurosurgery,4,46
+660,2026-02-25,Neurosurgery,3,52
+661,2026-03-21,General Surgery,5,18
+662,2026-01-11,General Surgery,5,-6
+663,2026-03-23,Neurosurgery,3,54
+664,2026-02-16,Cardiac,2,-22
+665,2026-02-09,General Surgery,8,47
+666,2026-01-14,Cardiac,3,-23
+667,2026-02-25,Orthopedics,8,86
+668,2026-01-14,Neurosurgery,1,-23
+669,2026-03-12,Cardiac,2,38
+670,2026-01-02,Neurosurgery,5,60
+671,2026-01-11,Neurosurgery,12,17
+672,2026-03-29,Orthopedics,7,-2
+673,2026-02-04,Orthopedics,5,23
+674,2026-01-19,Neurosurgery,2,-3
+675,2026-02-05,Neurosurgery,7,31
+676,2026-01-10,Neurosurgery,6,19
+677,2026-03-22,Orthopedics,8,5
+678,2026-01-14,Neurosurgery,3,32
+679,2026-02-20,General Surgery,6,52
+680,2026-02-26,Cardiac,6,65
+681,2026-02-08,Orthopedics,6,6
+682,2026-02-10,Neurosurgery,3,56
+683,2026-02-07,Cardiac,12,80
+684,2026-02-11,Orthopedics,7,26
+685,2026-02-16,Neurosurgery,2,6
+686,2026-03-29,Orthopedics,9,-39
+687,2026-01-27,Neurosurgery,8,29
+688,2026-02-22,General Surgery,11,82
+689,2026-03-23,Orthopedics,5,16
+690,2026-03-26,Cardiac,3,63
+691,2026-01-10,Neurosurgery,8,77
+692,2026-03-10,Neurosurgery,9,62
+693,2026-02-16,General Surgery,12,-24
+694,2026-02-01,General Surgery,11,45
+695,2026-03-24,Orthopedics,10,-34
+696,2026-02-12,Neurosurgery,7,-18
+697,2026-01-13,General Surgery,5,11
+698,2026-02-27,Orthopedics,6,55
+699,2026-03-28,Neurosurgery,10,83
+700,2026-02-14,Orthopedics,1,78
+701,2026-02-07,General Surgery,7,-24
+702,2026-01-19,General Surgery,6,34
+703,2026-02-28,Cardiac,4,88
+704,2026-02-14,Neurosurgery,8,-21
+705,2026-03-31,Neurosurgery,8,36
+706,2026-02-08,General Surgery,1,-16
+707,2026-02-13,General Surgery,11,-18
+708,2026-02-01,Orthopedics,9,-1
+709,2026-02-12,Orthopedics,9,64
+710,2026-01-30,Neurosurgery,7,2
+711,2026-03-23,Orthopedics,11,65
+712,2026-01-04,Neurosurgery,12,5
+713,2026-03-17,Neurosurgery,7,54
+714,2026-01-28,General Surgery,4,26
+715,2026-03-15,General Surgery,2,2
+716,2026-02-11,Cardiac,4,72
+717,2026-02-03,General Surgery,11,80
+718,2026-03-18,Cardiac,7,55
+719,2026-02-14,General Surgery,6,72
+720,2026-03-28,Orthopedics,12,31
+721,2026-03-28,General Surgery,3,35
+722,2026-01-31,General Surgery,5,-16
+723,2026-02-17,Orthopedics,12,-9
+724,2026-02-23,Neurosurgery,10,-10
+725,2026-02-24,Neurosurgery,3,79
+726,2026-03-13,Orthopedics,3,80
+727,2026-01-18,Cardiac,3,35
+728,2026-03-21,Neurosurgery,1,46
+729,2026-03-04,General Surgery,3,4
+730,2026-03-13,Neurosurgery,9,81
+731,2026-03-29,Neurosurgery,8,61
+732,2026-03-04,Neurosurgery,3,-24
+733,2026-01-29,General Surgery,5,-37
+734,2026-01-29,Cardiac,9,28
+735,2026-02-28,Orthopedics,10,81
+736,2026-03-15,General Surgery,2,23
+737,2026-03-11,Cardiac,1,67
+738,2026-02-24,Orthopedics,2,18
+739,2026-01-05,Cardiac,8,22
+740,2026-01-12,Cardiac,8,-15
+741,2026-01-27,Orthopedics,12,44
+742,2026-01-22,Neurosurgery,10,-10
+743,2026-01-27,Orthopedics,1,44
+744,2026-03-18,Cardiac,9,-2
+745,2026-02-07,Cardiac,5,23
+746,2026-01-18,General Surgery,7,-30
+747,2026-03-25,Cardiac,3,-12
+748,2026-01-19,Orthopedics,12,37
+749,2026-03-28,Orthopedics,7,80
+750,2026-03-15,Orthopedics,11,23
+751,2026-02-18,Neurosurgery,8,-26
+752,2026-02-21,General Surgery,9,26
+753,2026-02-28,Cardiac,8,38
+754,2026-01-12,General Surgery,12,72
+755,2026-01-09,Cardiac,9,56
+756,2026-02-24,Orthopedics,4,81
+757,2026-02-11,Cardiac,5,41
+758,2026-03-14,Orthopedics,8,42
+759,2026-01-06,General Surgery,2,72
+760,2026-01-16,General Surgery,3,67
+761,2026-01-01,Neurosurgery,7,6
+762,2026-03-25,Orthopedics,5,-5
+763,2026-01-12,Cardiac,11,47
+764,2026-01-11,Cardiac,6,-3
+765,2026-02-20,General Surgery,11,33
+766,2026-02-24,Orthopedics,11,-22
+767,2026-01-01,General Surgery,4,77
+768,2026-01-17,General Surgery,10,12
+769,2026-01-02,Neurosurgery,1,42
+770,2026-02-24,General Surgery,12,-12
+771,2026-01-10,Neurosurgery,4,53
+772,2026-01-14,General Surgery,2,35
+773,2026-02-08,Cardiac,3,52
+774,2026-03-24,Orthopedics,11,-9
+775,2026-03-09,General Surgery,10,-43
+776,2026-02-26,Orthopedics,6,9
+777,2026-02-22,Orthopedics,10,68
+778,2026-01-12,Orthopedics,2,-10
+779,2026-03-17,General Surgery,12,53
+780,2026-02-24,Cardiac,6,-10
+781,2026-02-05,Orthopedics,11,-24
+782,2026-03-12,Orthopedics,10,27
+783,2026-03-26,General Surgery,5,7
+784,2026-02-20,Orthopedics,5,-32
+785,2026-03-05,Orthopedics,7,-17
+786,2026-03-05,Orthopedics,11,-27
+787,2026-02-16,General Surgery,6,-12
+788,2026-03-14,Neurosurgery,7,48
+789,2026-03-02,Orthopedics,2,-41
+790,2026-01-02,General Surgery,5,10
+791,2026-01-08,General Surgery,7,84
+792,2026-03-22,Cardiac,12,83
+793,2026-02-24,Neurosurgery,12,57
+794,2026-03-23,General Surgery,9,-6
+795,2026-01-11,Cardiac,5,-25
+796,2026-01-20,Orthopedics,9,38
+797,2026-03-17,Neurosurgery,11,-29
+798,2026-03-31,Cardiac,7,16
+799,2026-02-01,General Surgery,2,66
+800,2026-02-28,General Surgery,10,-31
+801,2026-03-27,Cardiac,12,-1
+802,2026-01-02,General Surgery,12,-10
+803,2026-01-21,General Surgery,8,43
+804,2026-01-22,Cardiac,6,-13
+805,2026-01-16,Cardiac,1,40
+806,2026-02-04,Neurosurgery,9,-29
+807,2026-03-15,Cardiac,11,-26
+808,2026-02-28,Neurosurgery,9,47
+809,2026-03-05,General Surgery,10,-3
+810,2026-01-21,Cardiac,5,-19
+811,2026-01-30,General Surgery,12,85
+812,2026-01-06,General Surgery,1,17
+813,2026-03-02,General Surgery,6,53
+814,2026-01-23,Orthopedics,1,62
+815,2026-02-11,Orthopedics,4,61
+816,2026-02-04,Cardiac,2,50
+817,2026-03-06,General Surgery,11,-32
+818,2026-01-29,Orthopedics,9,-34
+819,2026-01-09,Neurosurgery,8,27
+820,2026-02-11,Cardiac,2,71
+821,2026-02-17,General Surgery,4,29
+822,2026-03-21,Cardiac,4,73
+823,2026-03-17,Cardiac,8,5
+824,2026-01-20,Orthopedics,1,59
+825,2026-01-30,General Surgery,9,43
+826,2026-02-12,General Surgery,1,51
+827,2026-01-14,Cardiac,4,90
+828,2026-02-23,Orthopedics,8,-30
+829,2026-02-05,Orthopedics,2,-34
+830,2026-03-08,Orthopedics,7,50
+831,2026-01-11,Neurosurgery,10,-21
+832,2026-03-23,Orthopedics,7,-26
+833,2026-02-25,General Surgery,11,-12
+834,2026-02-07,Orthopedics,5,35
+835,2026-03-31,Neurosurgery,12,38
+836,2026-02-27,Cardiac,5,14
+837,2026-01-26,General Surgery,3,-18
+838,2026-01-14,Orthopedics,3,70
+839,2026-02-10,Neurosurgery,7,-15
+840,2026-01-27,Cardiac,8,33
+841,2026-02-03,Neurosurgery,2,-22
+842,2026-03-29,Orthopedics,5,-35
+843,2026-02-11,Orthopedics,3,-22
+844,2026-02-15,Orthopedics,7,86
+845,2026-03-28,General Surgery,5,21
+846,2026-01-04,Orthopedics,7,70
+847,2026-01-13,Orthopedics,8,-19
+848,2026-01-16,Orthopedics,1,-30
+849,2026-01-17,Orthopedics,4,57
+850,2026-03-29,Cardiac,11,-24
+851,2026-01-10,Cardiac,1,-29
+852,2026-03-24,Orthopedics,8,-13
+853,2026-02-12,General Surgery,2,-35
+854,2026-01-07,Neurosurgery,3,65
+855,2026-03-05,Neurosurgery,1,52
+856,2026-01-23,Neurosurgery,6,9
+857,2026-02-05,Orthopedics,5,69
+858,2026-01-05,Orthopedics,10,17
+859,2026-03-05,Cardiac,7,77
+860,2026-01-12,General Surgery,5,53
+861,2026-02-23,Orthopedics,4,89
+862,2026-03-22,Orthopedics,9,-41
+863,2026-02-15,Neurosurgery,8,79
+864,2026-03-14,Cardiac,9,37
+865,2026-02-04,Neurosurgery,3,-39
+866,2026-03-18,Cardiac,4,-38
+867,2026-01-08,Cardiac,8,90
+868,2026-03-16,Cardiac,4,-5
+869,2026-02-01,General Surgery,11,16
+870,2026-03-10,Cardiac,12,-31
+871,2026-03-15,Orthopedics,7,45
+872,2026-01-23,Orthopedics,4,36
+873,2026-03-17,Cardiac,1,45
+874,2026-03-14,Orthopedics,4,81
+875,2026-01-23,Cardiac,8,-36
+876,2026-01-08,General Surgery,4,11
+877,2026-03-09,General Surgery,8,-45
+878,2026-03-20,Cardiac,4,-12
+879,2026-01-23,Cardiac,6,-30
+880,2026-01-19,General Surgery,10,-9
+881,2026-03-09,General Surgery,6,-27
+882,2026-03-26,Cardiac,7,-20
+883,2026-02-08,Cardiac,6,-11
+884,2026-02-25,Orthopedics,11,79
+885,2026-01-23,Cardiac,12,46
+886,2026-03-27,Orthopedics,10,-1
+887,2026-02-09,Neurosurgery,12,30
+888,2026-01-23,Orthopedics,12,-45
+889,2026-03-14,Neurosurgery,1,1
+890,2026-03-20,Cardiac,4,-19
+891,2026-01-19,Neurosurgery,6,-26
+892,2026-02-14,Orthopedics,6,-3
+893,2026-03-27,General Surgery,11,40
+894,2026-01-02,Neurosurgery,5,8
+895,2026-03-30,Orthopedics,2,44
+896,2026-01-14,Cardiac,12,-45
+897,2026-02-19,General Surgery,8,62
+898,2026-02-22,Orthopedics,8,51
+899,2026-03-11,Cardiac,7,-20
+900,2026-03-15,Neurosurgery,11,12
+901,2026-02-27,Orthopedics,2,-37
+902,2026-01-03,Cardiac,6,21
+903,2026-01-10,General Surgery,6,-2
+904,2026-01-21,Neurosurgery,12,-26
+905,2026-02-13,General Surgery,10,78
+906,2026-02-25,General Surgery,11,-3
+907,2026-01-21,Neurosurgery,1,-20
+908,2026-01-27,Cardiac,4,59
+909,2026-03-26,Cardiac,5,31
+910,2026-01-13,Orthopedics,1,55
+911,2026-01-20,Neurosurgery,1,47
+912,2026-02-24,General Surgery,2,30
+913,2026-01-26,Neurosurgery,2,-39
+914,2026-01-22,Orthopedics,11,29
+915,2026-03-02,General Surgery,2,33
+916,2026-03-02,Neurosurgery,8,22
+917,2026-03-24,General Surgery,9,54
+918,2026-02-17,Orthopedics,7,49
+919,2026-02-27,Orthopedics,1,22
+920,2026-03-01,Neurosurgery,5,12
+921,2026-03-14,Cardiac,1,-7
+922,2026-01-11,General Surgery,11,43
+923,2026-03-17,Neurosurgery,4,-30
+924,2026-03-08,Neurosurgery,7,76
+925,2026-03-02,Orthopedics,5,-25
+926,2026-01-05,Neurosurgery,9,87
+927,2026-01-16,Orthopedics,8,-1
+928,2026-01-28,Orthopedics,4,-13
+929,2026-02-24,General Surgery,2,66
+930,2026-03-22,Orthopedics,3,21
+931,2026-01-09,Cardiac,2,54
+932,2026-03-12,Neurosurgery,6,25
+933,2026-01-02,Neurosurgery,12,88
+934,2026-01-15,Neurosurgery,7,-7
+935,2026-03-14,Orthopedics,10,-20
+936,2026-03-14,General Surgery,2,28
+937,2026-02-22,Cardiac,5,53
+938,2026-03-15,Neurosurgery,10,76
+939,2026-01-23,General Surgery,5,58
+940,2026-03-21,Orthopedics,10,57
+941,2026-02-20,General Surgery,6,15
+942,2026-03-02,General Surgery,5,50
+943,2026-02-13,General Surgery,5,34
+944,2026-03-04,Cardiac,12,-20
+945,2026-01-18,Orthopedics,5,68
+946,2026-02-04,Cardiac,12,61
+947,2026-01-25,General Surgery,8,9
+948,2026-03-04,Neurosurgery,9,50
+949,2026-03-07,General Surgery,3,-29
+950,2026-03-06,Cardiac,7,-11
+951,2026-01-23,General Surgery,4,6
+952,2026-02-01,General Surgery,1,71
+953,2026-02-16,General Surgery,12,5
+954,2026-02-17,Cardiac,8,84
+955,2026-03-23,Neurosurgery,2,-38
+956,2026-02-17,Orthopedics,8,69
+957,2026-03-02,Orthopedics,10,44
+958,2026-01-21,Cardiac,5,-22
+959,2026-01-04,Cardiac,7,-33
+960,2026-03-15,Orthopedics,4,11
+961,2026-03-28,Orthopedics,4,23
+962,2026-03-07,Neurosurgery,1,-43
+963,2026-01-17,Neurosurgery,11,-1
+964,2026-01-29,General Surgery,5,33
+965,2026-02-24,Cardiac,7,44
+966,2026-02-02,Neurosurgery,4,74
+967,2026-03-28,Cardiac,9,56
+968,2026-01-01,General Surgery,9,50
+969,2026-02-08,Cardiac,11,-18
+970,2026-01-09,Neurosurgery,6,25
+971,2026-02-05,Cardiac,5,31
+972,2026-01-20,Orthopedics,9,16
+973,2026-03-18,General Surgery,7,36
+974,2026-01-04,Orthopedics,11,82
+975,2026-02-03,Cardiac,7,58
+976,2026-01-05,Neurosurgery,10,3
+977,2026-01-29,Cardiac,11,76
+978,2026-03-06,Cardiac,5,-2
+979,2026-02-07,Orthopedics,2,75
+980,2026-02-03,Orthopedics,12,1
+981,2026-03-25,Cardiac,2,11
+982,2026-01-29,Cardiac,12,33
+983,2026-02-12,Neurosurgery,6,21
+984,2026-03-01,Cardiac,2,75
+985,2026-03-23,General Surgery,10,-27
+986,2026-01-25,Neurosurgery,9,-15
+987,2026-03-09,Neurosurgery,5,60
+988,2026-01-20,General Surgery,3,6
+989,2026-02-22,Cardiac,10,72
+990,2026-02-10,Orthopedics,12,1
+991,2026-03-04,General Surgery,6,0
+992,2026-03-23,Cardiac,1,-44
+993,2026-02-05,Neurosurgery,4,-2
+994,2026-03-04,Orthopedics,2,-12
+995,2026-03-23,Neurosurgery,7,58
+996,2026-03-03,Neurosurgery,7,-44
+997,2026-03-10,General Surgery,4,50
+998,2026-02-11,General Surgery,9,3
+999,2026-03-28,General Surgery,1,18
+1000,2026-03-30,Orthopedics,6,34
